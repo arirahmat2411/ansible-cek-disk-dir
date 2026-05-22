@@ -26,10 +26,10 @@
       blockinfile:
         path: "/home/arirahmaty/projectansible/output.ansible/laporan-disk-date-backup-{{ hostvars['localhost']['global_time'] }}.txt"
         create: yes
-        marker: "# {mark} ANSIBLE REPORT: {{ inventory_hostname }}"
+        marker: "# {mark} ANSIBLE REPORT: {{ ansible_host }}"
         block: |
           ==========================================
-          LAPORAN DISK: {{ inventory_hostname }}
+          LAPORAN DISK IP: {{ ansible_host }}
           WAKTU: {{ lookup('pipe', 'date "+%Y-%m-%d %H:%M:%S"') }}
           ==========================================
           {{ disk_usage.stdout }}

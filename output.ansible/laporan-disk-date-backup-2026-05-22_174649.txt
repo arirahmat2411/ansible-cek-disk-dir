@@ -1,0 +1,203 @@
+# BEGIN ANSIBLE REPORT: 172.24.7.45
+==========================================
+LAPORAN DISK IP: 172.24.7.45
+WAKTU: 2026-05-22 17:46:54
+==========================================
+Filesystem                             Size  Used Avail Use% Mounted on
+devtmpfs                               4.0M     0  4.0M   0% /dev
+tmpfs                                   95G     0   95G   0% /dev/shm
+tmpfs                                   38G  438M   38G   2% /run
+efivarfs                                56K   17K   35K  33% /sys/firmware/efi/efivars
+/dev/vda2                               49G  4.4G   43G  10% /
+/dev/vdb1                              394G  378G   16G  97% /home/t24
+/dev/vda1                              200M  7.1M  193M   4% /boot/efi
+tmpfs                                   19G     0   19G   0% /run/user/0
+tmpfs                                   19G     0   19G   0% /run/user/1000
+172.24.7.37:/enas-apse3b0a8b58539723a  500G  270G  231G  54% /backup
+tmpfs                                   19G     0   19G   0% /run/user/9011
+tmpfs                                   19G     0   19G   0% /run/user/9013
+==========================================
+[2] ISI DIREKTORI BACKUP (ls -larth /backup):
+--------------------------------------------------
+total 137G
+drwxrwxrwx   3 root             root                79 Jun  1  2024 HELP.TEXT
+-rw-r--r--   1 root             root              1.4K Dec  3  2024 epel.repo.rpmnew
+-rwxr-xr-x   1             9003 t24bpja-mst       192M Mar 18  2025 T24Updates-2025-3-18-744.zip
+drwxr-xr-x   3 oper             t24                 34 Mar 21  2025 isb_pre_configure_bpja_r24
+drwxr-xr-x   3 oper             t24                 34 Mar 21  2025 isb_pre_configure_bpjs_r24
+drwxr-xr-x   3 oper             t24                 34 Mar 21  2025 isb_pre_configure_component_r24
+-rw-r--r--   1 t24bpjs-sit      t24                968 Mar 24  2025 kotlin-stdlib-jdk8-1.8.0.jar
+-rw-r--r--   1 t24bpjs-sit      t24                963 Mar 24  2025 kotlin-stdlib-jdk7-1.8.0.jar
+-rw-r--r--   1 t24bpjs-sit      t24               217K Mar 24  2025 kotlin-stdlib-common-1.8.22.jar
+-rw-r--r--   1 t24bpjs-sit      t24               1.6M Mar 24  2025 kotlin-stdlib-1.8.22.jar
+drwxr-xr-x   2             9003 t24bpja-mst          6 Mar 28  2025 registry_data
+drwxr-xr-x   3 oper             oper                34 Apr  7  2025 isb_pre_configure_bpjs_r24_2
+-rw-r--r--   1 oper             oper               64K Apr 22  2025 telnet-0.17-85.el9.x86_64.rpm
+-rw-r--r--   1 t24bpjs-sit      t24                594 Apr 22  2025 backup-conf.tar.gz
+drwxr-xr-x   9 t24bpjs-sit      t24                105 Apr 22  2025 standalone_bak
+drwxr-xr-x   3 t24bpjs-sit      t24                 57 May 19  2025 BPSY001-ISB.R22
+-rw-r--r--   1 t24bpjs-sit      t24               7.4K May 19  2025 BPSY001-ISB.R22.zip
+-rw-r--r--   1 t24bpjs-sit      t24                14M May 23  2025 isblib.jar
+-rw-r--r--   1 oper             t24                14M Jun  2  2025 R24_V1_Islamic_TAFJ_new.zip
+drwxr-xr-x   3 t24bpjs-sit      t24                 24 Jun  3  2025 panin
+-rw-r--r--   1               26                26 318M Jun  9  2025 backup-data-master.tar.gz
+-rw-r--r--   1               26                26 533M Jun  9  2025 backupdatajambi-mst-devbefore-restore.tar.gz
+-rw-r--r--   1               26                26 340M Jun  9  2025 backup.ater.add.lrt.09.06.25.tar.gz
+-rw-r--r--   1               26                26 318M Jun  9  2025 before-restortdata-dev
+-rw-------   1               26                26 1.6K Jun  9  2025 db.log
+-rw-r--r--   1               26                26  491 Jun 11  2025 backup-database-jambi-konven-20250611171842.log
+-rw-r--r--   1               26                26 308M Jul  9  2025 backup-database-jambi-konven-dev-before-restore-20250709115606.zip
+-rw-r--r--   1               26                26  567 Jul  9  2025 backup-database-jambi-konven-dev-before-restore-20250709115606.log
+-rw-r--r--   1               26                26 325M Jul 22  2025 backup-db.jambikonvendev.afterlrt.bef.cus.22.07.25.tar.gz
+drwxr-xr-x   2 root             root              4.0K Jul 24  2025 backup.repos
+-rw-r--r--   1               26                26 328M Jul 29  2025 backup-folderdate.jambikonvendev.afterlrt.all.29.07.25.tar.gz
+-rw-r--r--   1               26                26 297M Jul 29  2025 backup-database.jambikonvendev.afterlrt.all.29.07.25-20250729142711.zip
+-rw-r--r--   1               26                26  586 Jul 29  2025 backup-database.jambikonvendev.afterlrt.all.29.07.25-20250729142711.log
+-rw-r--r--   1               26                26 340M Jul 30  2025 backup-db-jmb-kvn-mst-beforerestore-datajmb-kvn-dev-afterlrt.all.29.07.25.tar.gz
+drwxr-xr-x   5               26                26   94 Jul 30  2025 folder-backup
+-rw-------   1               26                26  30K Jul 31  2025 postgresql.conf
+-rw-------   1               26                26 5.8K Jul 31  2025 pg_hba.conf
+drwxr-xr-x   2 root             root              4.0K Aug 12  2025 package
+-rw-r--r--   1               26                26  129 Aug 12  2025 backup-pg_20250812184312.log
+-rwxr-xr-x   1 root             root              3.6K Aug 12  2025 create_t24_service.sh
+-rw-r--r--   1             9003 t24                61K Aug 12  2025 scritps.tar.gz
+-rw-r--r--   1 root             root              5.0K Aug 20  2025 conf.tar.gz
+drwxrwxrwx   5 t24bpjs-sit      t24                 86 Aug 20  2025 tmp
+-rw-r--r--   1 t24bpjs-sit      t24               216M Sep  8  2025 backup-jboss-chn.tar.gz
+-rw-r--r--   1               26                26 348M Sep  9  2025 after.add.lrt.from.hibank.09.09.25.tar.gz
+-rw-r--r--   1 t24bpjs-sit      t24               901K Sep  9  2025 backup-como-before-test-cob-error.tar.gz
+drwxr-xr-x   2 t24bpjs-sit      t24               144K Sep  9  2025 como
+drwxr-xr-x   3 t24bpjs-sit      t24                 29 Sep  9  2025 dbrestore
+-rw-r--r--   1               26                26 372M Sep  9  2025 backup-dbafter.apply.version.from.hibank.09.09.25.tar.gz
+drwxr-xr-x   8 t24bpjs-sit      t24                 79 Sep 10  2025 bpjs-dev-new
+-rw-r--r--   1 oper             oper              537M Sep 11  2025 TAFJ.R24.SP24.0.tar.gz
+-rw-r--r--   1 oper             oper               45M Sep 11  2025 transact-explorer-wa-24.0.114.war
+-rw-r--r--   1 oper             oper              127M Sep 11  2025 tb-server-24.0.46.war
+-rw-r--r--   1 oper             t24                15M Sep 11  2025 Transact.HelpText.R24.zip
+-rw-r--r--   1 t24bpjs-sit      t24               1.7M Sep 11  2025 kotlin-stdlib-2.1.20.jar
+-rw-r--r--   1 t24bpjs-sit      t24               350K Sep 19  2025 R24_SC_SccReports_1_JAVA_11.jar
+drwxr-xr-x   2 t24bpjs-sit      t24                209 Sep 20  2025 bakup-jmbk-dev
+-rw-r--r--   1             9003 t24bpja-mst       173M Sep 23  2025 T24Updates-2025-9-19-810.zip
+drwxr-xr-x   2 root             root              4.0K Oct  1  2025 javac
+-rwxr-xr-x   1 root             root              1.7K Oct  2  2025 info.sh
+-rw-r--r--   1             9004 t24                18M Oct  6  2025 TAFJJEE_EAR-OLD.ear
+drwxrwsr-x   3             9004 t24                 17 Oct  6  2025 backup-bpja-dm1
+-rw-r--r--   1 root             root               18M Oct 15  2025 TAFJJEE_EAR.ear
+-rw-r--r--   1 root             root              422M Oct 24  2025 T24Updates-2025-10-24-512.zip
+-rwxr--r--   1 t24bpjsyariahuat t24               4.3K Oct 27  2025 cob_progress.sh
+drwxr-xr-x   2 oper             oper                43 Oct 29  2025 jmb-mst-pat
+drwxr-xr-x   3 t24bpjs-sit      t24                 21 Oct 29  2025 tafj
+-rw-r--r--   1             9004 t24                56K Oct 30  2025 standalone_web1.xml
+-rw-r--r--   1             9004 t24               199M Nov 11  2025 backup-chn.tar.gz
+drwxr-xr-x   2 t24bpjs-sit      t24               4.0K Nov 12  2025 deployments
+-rw-r--r--   1 root             root              173M Nov 12  2025 jar
+drwxr-xr-x   2             9003 t24               8.0K Nov 12  2025 patcheess
+drwxr-xr-x   3 root             root                63 Nov 18  2025 patches-jmbk
+drwxrwxrwx   2 oper             oper               336 Nov 18  2025 backup-bpjk-mst
+-rw-------   1 root             root              3.6K Nov 26 05:45 sshd_config
+drwxrwsr-x   3 root             t24               4.0K Dec  2 18:14 backup-bpjs-dm1
+-rw-r--r--   1             9007 t24bpjsyariah-dm2   24 Dec 17 10:46 transact-explorer-wa.war.deployed
+-rwxr-xr-x   1             9007 t24bpjsyariah-dm2  45M Dec 17 10:46 transact-explorer-wa.war-old
+drwxrwxr-x   3 t24bpjs-sit      t24                186 Dec 18 22:01 backup-bpjs-sit
+-rw-r--r--   1 oper             oper               20M Dec 22 11:25 TOCF_EE-TAFJ-24.0.3.zip
+drwxr-xr-x   4 t24bpjs-sit      t24                132 Dec 22 11:26 patches-jmbs
+drwxr-xr-x   2 oper             oper               159 Dec 22 15:16 package_web
+drwxr-xr-x   2 root             root                38 Dec 22 18:35 scipts-dev
+-rwxr-xr-x   1             9001 t24                45M Jan  2 23:50 transact-explorer-wa.war
+-rw-r--r--   1 t24bpjs-sit      t24                  0 Jan  5 11:46 tb-server.war
+drwxrwxrwx   3             9005 t24                 17 Jan  7 17:31 backup-bpjk-sit
+-rw-r--r--   1 oper             oper              486M Jan 14 16:45 T24Updates-2026-1-14-104.zip
+drwxr-xr-x   2 root             root                42 Jan 14 23:36 patchesjmbk-terbaru
+-rw-r--r--   1 root             root               13M Jan 15 17:18 tocfee.ear
+drwxr-xr-x  13 root             root               242 Jan 15 17:41 bnk.interface
+-rw-r--r--   1 t24bpjs-sit      t24               317M Jan 21 12:04 backupswif.tar.gz
+-rw-r--r--   1 t24bpjs-sit      t24               830M Jan 21 16:47 bacup-jbos-swift.tar.gz
+-rw-r--r--   1             9003 t24                33K Jan 23 15:30 E.CONV.AA.LOAN.INFO
+-rwxr-xr-x   1 oper             oper                57 Jan 26 17:55 BACKUP.DB
+-rwx--x--x   1 oper             oper               716 Jan 26 17:55 run_backup-db.sh
+-rwxr-xr-x   1 oper             oper                58 Jan 26 17:56 BACKUP.APP
+-rwx--x--x   1 oper             oper              2.4K Jan 26 17:56 run_backup-app.sh
+-rwxr-xr-x   1               26                26 3.2K Jan 26 18:10 run_backupdb_bpjsdev.sh
+drwxr-xr-x   2 root             root                 6 Jan 29 16:21 backuk-jmb-194.2
+-rw-r--r--   1 oper             t24               177M Feb  3 15:17 modules.tar.gz
+-rw-r--r--   1 oper             oper               70M Feb  3 16:33 web-bina.zip
+-rw-r--r--   1               26                26 6.9G Feb 14 17:32 Backup.dbbt24bpjkonvendm2.BeforeCOB.tar.gz
+-rw-r--r--   1 t24bpjkonvendm2  t24bpjkonvendm2   4.7G Feb 14 17:34 Backup.appt24bpjkonvendm2.BeforeCOB.tar.gz
+drwxrwsr-x   3 root             t24                120 Mar  5 14:54 backup-bpjs-uat
+dr-xr-xr-x. 20 root             root              4.0K Mar 25 11:42 ..
+-rw-r--r--   1 t24bpjsyariahuat t24                40M Apr 29 14:23 conf_backup.zip
+drwxr-xr-x   2 sftpbpjk-sit     t24                 38 Apr 30 12:35 custom-explorer
+-rw-r--r--   1               26                26  13G May  5 18:07 db24bpjkonvenuat2-before-cob-to-sys-20260408.tar.gz
+-rw-r--r--   1 t24bpjkonvenuat2 t24bpjkonvenuat2   18G May  5 18:14 t2424bpjkonvenuat2-before-cob-to-sys-20260408.tar.gz
+-rw-r--r--   1               26                26 535M May 11 22:14 backup-app-dbbbpja-mst-restore-to-t24bpjk-dm3.tar.gz
+-rw-r--r--   1             9003 t24               2.4G May 11 22:22 backup-app-t24bpja-mst-restore-to-t24bpjk-dm3.tar.gz
+-rw-r--r--   1               26                26 440M May 11 23:03 backup-dbb-bpja-dev-tgl11-mei-2026.tar.gz
+-rw-r--r--   1 t24bpjs-sit      t24               4.2G May 11 23:09 backup-app-t24bpja-dev-tgl11-mei-2026.tar.gz
+-rw-r--r--   1 t24bpjkonven-dm3 t24bpjkonven-dm3  2.4G May 12 14:57 backup-app-t24bpjkonven-dm3-before-cob-30-april2026.tar.gz
+-rw-r--r--   1               26                26 533M May 12 14:57 backup-dbb-t24bpjkonven-dm3-before-cob-30-april2026.tar.gz
+-rw-r--r--   1               26                26 673M May 13 09:22 backup-dbb-t24bpjkonven-dm3-date-20250430.tar.gz
+-rw-r--r--   1 t24bpjkonven-dm3 t24bpjkonven-dm3  2.5G May 13 09:22 backup-app-t24bpjkonven-dm3-date-20250430.tar.gz
+-rw-r--r--   1               26                26 688M May 15 14:39 backup-dbb-t24bpjkonven-dm3-sys-20260430.tar.gz
+-rw-r--r--   1 t24bpjkonven-dm3 t24bpjkonven-dm3  2.6G May 15 14:40 backup-app-t24bpjkonven-dm3-sys-20260430.tar.gz
+-rw-r--r--   1               26                26 6.6G May 17 11:10 Backup.DB-t24bpjkonven-dm3.AfterAccount.tar.gz
+-rw-r--r--   1 root             root              3.1G May 17 11:38 Backup.APP-t24bpjkonven-dm3.AfterAccount.tar.gz
+drwxr-xr-x   3 root             root                17 May 17 11:43 test
+-rw-r--r--   1 t24bpjkonven-dm3 t24bpjkonven-dm3  3.2G May 17 20:40 Backup.app-t24bpjkonven-dm3.AfterDepo.tar.gz
+-rw-r--r--   1               26                26 6.5G May 17 20:41 Backup.dbb-t24bpjkonven-dm3.AfterDepo.tar.gz
+-rw-r--r--   1 t24bpjkonven-dm3 t24bpjkonven-dm3  3.2G May 18 13:52 Backup.app-t24bpjkonven-dm3.BeforeLoan.tar.gz
+-rw-r--r--   1               26                26 6.6G May 18 13:53 Backup.dbb-t24bpjkonven-dm3.BeforeLoan.tar.gz
+-rw-r--r--   1               26                26 8.3G May 21 19:19 Backup.dbb-t24bpjkonven-dm3.AfterTreasury.tar.gz
+-rw-r--r--   1 t24bpjkonven-dm3 t24bpjkonven-dm3  3.2G May 21 19:25 Backup.app-t24bpjkonven-dm3.AfterTreasury.tar.gz
+drwxrwxrwx  44             9003 t24               8.0K May 21 20:03 .
+-rw-r--r--   1               26                26  13G May 21 20:09 backup-dbb-t24bpjkonvenuat2-beforecob-11-april2026.tar.gz
+-rw-r--r--   1 t24bpjkonvenuat2 t24bpjkonvenuat2   19G May 21 20:21 backup-app-t24bpjkonvenuat2-beforecob-11-april2026.tar.gz
+drwxrwsr-x   4 root             t24               4.0K May 21 23:16 backup-bpjs-mst
+drwxrwsr-x   3 root             t24               4.0K May 21 23:18 backup-bpjs-mst-per2hari
+drwxrwsr-x   3 root             t24                232 May 21 23:42 backup-bpjs-dev
+drwxrwsr-x   3 root             t24               4.0K May 21 23:43 backup-bpjs-dev-per2hari
+# END ANSIBLE REPORT: 172.24.7.45
+# BEGIN ANSIBLE REPORT: 172.24.3.34
+==========================================
+LAPORAN DISK IP: 172.24.3.34
+WAKTU: 2026-05-22 17:46:54
+==========================================
+Filesystem      Size  Used Avail Use% Mounted on
+devtmpfs         32G     0   32G   0% /dev
+tmpfs            32G   12K   32G   1% /dev/shm
+tmpfs            32G  3.1G   29G  10% /run
+tmpfs            32G     0   32G   0% /sys/fs/cgroup
+/dev/vda1       246G  162G   83G  67% /
+/dev/vdf1       296G   66G  215G  24% /home/t24
+/dev/vde1       1.5T  1.4T   29G  99% /db_data3
+/dev/vdb1       985G  856G   87G  91% /backup
+/dev/vdd1       1.5T  1.4T   29G  99% /db_data2
+/dev/vdc1       1.5T  1.4T   29G  99% /db_data1
+tmpfs           6.3G   56K  6.3G   1% /run/user/1000
+tmpfs           6.3G   12K  6.3G   1% /run/user/42
+tmpfs           6.3G     0  6.3G   0% /run/user/2002
+==========================================
+[2] ISI DIREKTORI BACKUP (ls -larth /backup):
+--------------------------------------------------
+total 21G
+lrwxrwxrwx   1 db2inst1           db2iadm1   15 Jul 12  2021 como -> ../log/T24/como
+-rw-------   1 root               root     6.2G Dec  3  2024 messages
+-rw-r--r--   1 root               root     3.0G Apr 15  2025 backup-samp-fdssupport-dates20250305-20250414
+-rw-r--r--   1 t24samp-fdssupport t24      1.9G May  5  2025 jboss-eap-samp-fdssuport.zip
+-rw-r--r--   1 t24samp-fdssupport t24      3.8G Jun 18  2025 backup-samp-fdssupport-beforecob01MAY2025-20250618.tar.gz
+drwxr-xr-x   5 db2inst1           db2iadm1 4.0K Aug 26  2025 UD
+-rw-r--r--   1 db2inst1           db2iadm1 4.4M Sep 23  2025 log_como_cob.tar.gz
+-rw-r--r--   1 db2inst1           db2iadm1 4.3M Sep 27  2025 log_como_COB.tar.gz
+-rw-r--r--   1 db2inst1           db2iadm1 2.7K Oct  1  2025 bash_profile-fdssupport-01-10-2025
+-rw-r--r--   1 db2inst1           db2iadm1  30K Oct  1  2025 tafj.properties-fdssupport-01-10-2025
+-rw-r--r--   1 db2inst1           db2iadm1 1.3G Jan 10 13:48 holdbss.tar.gz
+dr-xr-xr-x. 23 root               root     4.0K Jan 14 14:32 ..
+drwxr-xr-x   3 db2inst1           db2iadm1 4.0K Jan 22 10:47 archive
+-rw-r--r--   1 db2inst1           db2iadm1  121 Jan 22 16:02 como19.tar.gz
+drwxr-xr-x   2 db2inst1           db2iadm1  36K Jan 23 14:33 TMP
+-rw-r--r--   1 root               root     1.3G Apr 12 22:15 holdbss20260410.tar.gz
+drwxr-xr-x   2 db2inst1           db2iadm1 4.0K May  5 11:00 BACKUP.ONLINE.DBSMPRD.20260505.BEFORE-COB
+-rw-r--r--   1                901      900 2.8G May  6 00:37 BACKUP.SAMP-CBS.t24sampprod.20260505.BEFORE-COB.tar.gz
+-rw-r--r--   1 root               root     172M May 13 09:47 holdbss20260505.tar.gz
+drwxr-xr-x   7 db2inst1           db2iadm1 4.0K May 13 15:05 .
+drwxr-xr-x   2 root               root     4.0K May 13 15:05 ekstrak
+# END ANSIBLE REPORT: 172.24.3.34
