@@ -1,0 +1,39 @@
+---
+- name: Ambil Waktu Lokal WSL
+  hosts: localhost
+  gather_facts: yes
+  tasks:
+    - name: Set tanggal dan jam saat ini ke memory
+      set_fact:
+        global_time: "{{ ansible_date_time.date }}_{{ ansible_date_time.hour }}{{ ansible_date_time.minute }}{{ ansible_date_time.second }}"
+
+- name: Monitoring Kapasitas Disk Server
+  hosts: myservers
+  gather_facts: no
+
+  tasks:
+    - name: Mengambil data df -h
+      command: df -h
+      register: disk_usage
+
+    - name: Cek Folder Backup
+      command: ls -larth /backup
+      register: cek_backup
+
+    - name: Gabungkan hasil ke satu file txt di WSL
+      delegate_to: localhost
+      throttle: 1 #antrian penulisan
+      blockinfile:
+        path: "/home/arirahmaty/projectansible/output.ansible/laporan-disk-date-backup-{{ hostvars['localhost']['global_time'] }}.txt"
+        create: yes
+        marker: "# {mark} ANSIBLE REPORT: {{ inventory_hostname }}"
+        block: |
+          ==========================================
+          LAPORAN DISK: {{ inventory_hostname }}
+          WAKTU: {{ lookup('pipe', 'date "+%Y-%m-%d %H:%M:%S"') }}
+          ==========================================
+          {{ disk_usage.stdout }}
+          ==========================================
+          [2] ISI DIREKTORI BACKUP (ls -larth /backup):
+          --------------------------------------------------
+          {{ cek_backup.stdout if cek_backup.rc == 0 else 'Gagal mengakses folder backup atau folder tidak ditemukan.' }}
